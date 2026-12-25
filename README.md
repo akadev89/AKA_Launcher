@@ -1,13 +1,9 @@
 🌐 [Read in English](README.en.md)
 
 # 📺 AKA Launcher
-
-Yapay zekâ desteğiyle sıfırdan geliştirdiğim, Android/Google TV/BOX için sade ve hafif bir ana ekran uygulaması. Ücretsiz, reklamsız, bağımsız. (VirusTotal sonucu görseldedir.)
-
-**Sürüm:** 1.2
+Yapay zekâ desteğiyle sıfırdan geliştirdiğim, Android/Google TV/BOX için sade ve hafif bir ana ekran uygulaması. Ücretsiz, reklamsız, bağımsız.
 
 ## ✨ Özellikler
-
 - 🪶 **Hafif yapı:** Saf Java, harici kütüphane yok; reklam/takip yok.
 - ⚙️ **Kolay kurulum:** Gerekli izinler ve ayarlar adım adım yönlendirilir; ADB ile otomatik izin onarımı yapılır.
 - 🏠 **Varsayılan başlatıcı:** AKA veya Sistem seçilebilir; rol + set-home-activity denenir, 3 kez tekrarlanır, olmazsa sistem rol seçicisi açılır.
@@ -23,19 +19,16 @@ Yapay zekâ desteğiyle sıfırdan geliştirdiğim, Android/Google TV/BOX için 
 - 🛡️ **Güvenlik:** Sıfırlama yalnızca AKA Launcher ayarlarını etkiler; sistem launcher geri yükleme/kurtarma seçenekleri vardır. Askıya alınmış (suspend) sistem launcher'ı da desteklenir.
 
 ## 📌 Kurulum Notu
-
 - 🚫 Play Protect kapalı olmalı.
 - 🔧 USB hata ayıklama açık olmalı.
 - ✅ TV'de çıkan USB onayında **İzin Ver** seçin; "Bu bilgisayara her zaman izin ver" işaretlenirse bir daha sorulmaz.
 
 ## ⚖️ Telif Hakkı ve Kullanım
-
 © 2026 AKA Launcher. Tüm hakları saklıdır.
 
 Bu proje ve yayınlanan APK dosyaları AKA Launcher'a aittir. Kaynak kod, APK, görseller ve proje içeriğinin izinsiz kopyalanması, değiştirilmesi, yeniden yayımlanması veya dağıtılması yasaktır. Yazılım “olduğu gibi” sunulur; kullanım sorumluluğu kullanıcıya aittir.
 
 ## 📄 Üçüncü Taraf Lisanslar / Atıflar
-
 Uygulama; saf Java ile geliştirilmiştir, harici kütüphane içermez. Aşağıdaki dış kaynaklar/servisler kendi lisans ve koşullarına tabidir:
 
 - **Medya görselleri:** İçerik kaynağının/uygulamanın verdiği URL'lerden alınır.
