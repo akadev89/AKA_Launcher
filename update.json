@@ -1,6 +1,0 @@
-{
-  "versionCode": 33,
-  "versionName": "1.3",
-  "notes": "- R8 obfuscation + optimizasyon etkinleştirildi.\n- Ayarlar > Hakkında: Otomatik Güncellemeler (Kapalı/Günlük/Haftalık/Aylık) ve Güncellemeleri Şimdi Denetle eklendi.\n- Yeni sürüm bulunduğunda sürüm/not ekranı gösterilir; Şimdi Güncelle indirip kurar, Daha Sonra döngünün yarısı kadar erteler.",
-  "apkUrl": "https://github.com/akadev89/AKA_Launcher/releases/download/v1.0/aka-tv-launcher-v1.2-32.apk"
-}
