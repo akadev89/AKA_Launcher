@@ -1,13 +1,9 @@
 🌐 [Türkçe Oku](README.md)
 
 # 📺 AKA Launcher
-
-A simple and lightweight home screen app for Android/Google TV/BOX, built from scratch with AI assistance. Free, ad-free, independent. (VirusTotal result is shown in the image.)
-
-**Version:** 1.2
+A simple and lightweight home screen app for Android/Google TV/BOX, built from scratch with AI assistance. Free, ad-free, independent.
 
 ## ✨ Features
-
 - 🪶 **Lightweight:** Pure Java, no external libraries; no ads or tracking.
 - ⚙️ **Easy setup:** Required permissions and settings are guided step by step; automatic permission repair is attempted via ADB.
 - 🏠 **Default launcher:** Choose AKA or System; role + set-home-activity is tried, retried up to 3 times, and falls back to the system role picker if needed.
@@ -23,19 +19,16 @@ A simple and lightweight home screen app for Android/Google TV/BOX, built from s
 - 🛡️ **Safety:** Reset affects only AKA Launcher settings; system launcher restore/recovery options are available. Suspended system launchers are also supported.
 
 ## 📌 Installation Note
-
 - 🚫 Play Protect must be off.
 - 🔧 USB debugging must be enabled.
 - ✅ Select **Allow** on the TV USB authorization prompt; checking “Always allow from this computer” prevents repeated prompts.
 
 ## ⚖️ Copyright and Use
-
 © 2026 AKA Launcher. All rights reserved.
 
 This project and the published APK files belong to AKA Launcher. Unauthorized copying, modification, redistribution, or republishing of the source code, APK, images, or project content is not allowed. The software is provided “as is”; use is at the user's own risk.
 
 ## 📄 Third-Party Licenses / Attributions
-
 The app is developed in pure Java and contains no external libraries. The following external sources/services are subject to their own licenses and terms:
 
 - **Media artwork:** Fetched from URLs provided by the content source or the app.
