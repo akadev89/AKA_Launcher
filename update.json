@@ -1,0 +1,7 @@
+{
+  "versionCode": 33,
+  "versionName": "1.3",
+  "notes": "- Bildirim dinleyicisi (İzlemeye Devam Et): izin ve bağlantı durumu Secure ayar + NotificationManager üzerinden doğrulanır; erişim kapatıldığında eski servis örneği bağlı sayılmaz. Yeniden bağlanma ve yoklama akışı bu kontrole göre çalışır.\n- Varsayılan başlatıcı (HOME) onarımı: devre dışı bırakma sırasında ADB yeniden yetkilendirme ve bekleme süresi kontrolleri eklendi; disable-user engellendiğinde askıya alma (pm suspend) yedeği arka plan kısıtı ve zorla durdurma ile güçlendirildi.\n- İç bakım: kullanılmayan import, metot, sabit, alan ve yerel değişkenler temizlendi; SharedPreferences adları Prefs sabitlerinde toplandı; yanıltıcı isim ve yorumlar düzeltildi.",
+  "apkUrl": "https://github.com/akadev89/AKA_Launcher/releases/download/v1.3/aka-tv-launcher-v1.3-33.apk",
+  "sha256": "ac6a0e7288f22a228156fde80fd1d8ebb12a5470a31731bb28755b2a8d31cd98"
+}
