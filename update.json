@@ -1,0 +1,7 @@
+{
+  "versionCode": 34,
+  "versionName": "1.4",
+  "notes": "Ayarlar > Genel > Reklam Engelleme (AdGuard) satırı eklendi; tıklanınca Açık/Kapalı geçiş yapar. Açıkken Özel DNS AdGuard DNS'e (dns.adguard-dns.com, DNS-over-TLS) ayarlanır; kapatınca önceki DNS ayarına (varsayılan: Otomatik) dönülür.\nGüvenli geçiş: internet yoksa ayar hiç değiştirilmez; açmadan önce DoT ucuna (TCP 853) erişim kontrol edilir, uygulama sonrası DNS çözümlemesi doğrulanır; sorun olursa önceki ayara otomatik geri dönülür.\nSatır durumu gerçek sistem ayarından okunur; WRITE_SECURE_SETTINGS izni yoksa veya cihaz Android 9 öncesiyse işlem yapılmaz ve bilgi verilir.\nUygulama Kaldır (Remove) akışında da AdGuard DNS ayarı kapatılıp önceki/varsayılan ayara geri dönülür.\nVPN aktifyken AdGuard DNS açılmaya çalışılırsa hiçbir ayar değişmez; \"VPN aktif; Private DNS uygulanamaz\" uyarısı gösterilir.",
+  "apkUrl": "https://github.com/akadev89/AKA_Launcher/releases/download/v1.4/aka-tv-launcher-v1.4-34.apk",
+  "sha256": "f1bbc164822e3302c4bef7b0563e35dcfd5e7f0016ec9a6e9a94743f3ef7d29a"
+}
