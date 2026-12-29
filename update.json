@@ -1,0 +1,8 @@
+{
+  "versionCode": 35,
+  "versionName": "1.5",
+  "notesTr": "- Sürüm notları yalnızca geçerli sürüm için Türkçe (TR) ve İngilizce (EN) olarak hazırlanır; sistem dili Türkçe ise TR, değilse EN notlar gösterilir.\n- Uygulama içi güncelleme bilgi ekranında sürüm numarası ve yalnızca o sürümün notları gösterilir.\n- Derleme sırasında geçerli sürümün TR/EN notları SURUM_NOTLARI.txt içinden otomatik alınır ve yalnızca release/update.json güncellenir; notlar eksik veya boş olsa bile TR ve EN alanları yazılır.",
+  "notesEn": "- Release notes are prepared only for the current version in Turkish (TR) and English (EN); the in-app update info screen shows TR notes when the system language is Turkish, otherwise EN.\n- The in-app update info screen shows the version number and only that version's notes.\n- During build, the current version's TR/EN notes are taken automatically from SURUM_NOTLARI.txt and only release/update.json is updated; the TR and EN fields are written even if notes are missing or empty.",
+  "apkUrl": "https://github.com/akadev89/AKA_Launcher/releases/download/v1.5/aka-tv-launcher-v1.5-35.apk",
+  "sha256": "4c63178c5aae0a3d4199777caeb9fd595bed26bc530af45d4a922285a489a182"
+}
