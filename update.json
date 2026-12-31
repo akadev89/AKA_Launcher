@@ -1,0 +1,8 @@
+{
+  "versionCode": 36,
+  "versionName": "1.6",
+  "notesTr": "- 1.5 sürümünde APK kurma/güncelleme adımında görülen \"paket uyumsuz\" hatası düzeltildi.\n- Dosya yöneticisinden kurulan APK artık seçilen dosyanın tam yoluna göre açılıyor; aynı addaki eski bir APK dosyası yanlışlıkla kurulmuyor.\n- Otomatik değişiklik özeti: İndirici ve kurulum, Menüler ve paneller, FileIntents, ADB ve ağ aktarımı, TlsClockDiag, İzlemeye Devam Et, İlk kurulum, Metinler ve çeviriler, AkaApplication, Güncelleme, InfoHttp, Varsayılan başlatıcı.",
+  "notesEn": "- Fixed the \"package incompatible\" error seen in the APK install/update step in version 1.5.\n- APKs installed from the file manager now open using the exact path of the selected file; a stale APK with the same name is no longer installed by mistake.\n- Automatic change summary: Downloader and installation, Menus and panels, FileIntents, ADB and network transfer, TlsClockDiag, Continue Watching, Initial setup, Texts and translations, AkaApplication, Updates, InfoHttp, Default launcher.",
+  "apkUrl": "https://github.com/akadev89/AKA_Launcher/releases/download/v1.6/aka-tv-launcher-v1.6-36.apk",
+  "sha256": "d0294cdf547279d11b1725cb04a05f6f24b0f0181d72fcbf7c1d845fc3be2dfe"
+}
